@@ -7,6 +7,7 @@
 #include <limits>        // For numeric limits (numeric_limits)
 #include <sstream>       // For string stream parsing
 #include <cctype>        // For character type checking
+#include <filesystem>
 
 using namespace std;
 
@@ -163,14 +164,19 @@ int main() {
 
     // UPDATE THESE TO MATCH YOUR FILE NAMES
     vector<string> inputFiles = {
-        "1.txt",
-        "2.txt",
-        "3.txt",
-        "4.txt",
-        "5.txt"
+        "../1.txt",
+        "../2.txt",
+        "../3.txt",
+        "../4.txt",
+        "../5.txt",
+        "../6.txt",
+        "../7.txt",
+        "../8.txt",
+        "../9.txt",
+        "../10.txt"
         // Add all your .txt files here
     };
-
+    cout << "Current working directory: " << filesystem::current_path() << endl;
     for (const string& filename : inputFiles) {
         vector<Point> points = readPointsFromFile(filename);
 
